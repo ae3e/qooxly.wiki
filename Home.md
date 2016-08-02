@@ -1,1 +1,1 @@
-Welcome to the qxchart wiki!
+Welcome to the qooxly wiki!
