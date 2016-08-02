@@ -1,4 +1,4 @@
-
+* - [ ] Complete forms with missing properties
 * - [ ] Add menu for scatter, line trace, area trace and bar trace
 * - [ ] Add annotations, shapes
 * - [ ] Group data in a single tab
