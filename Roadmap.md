@@ -1,3 +1,4 @@
+* - [ ] Date format support
 * - [ ] Complete forms with missing properties
 * - [ ] Add menu for scatter, line trace, area trace and bar trace
 * - [ ] Create margin and legend classes
