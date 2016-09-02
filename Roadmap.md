@@ -1,4 +1,4 @@
-* - [ ] Why init values are not set with form binding
+* - [x] Why init values are not set with form binding
 * - [ ] Complete forms with missing properties
 * - [ ] Add menu for scatter, line trace, area trace and bar trace
 * - [x] Create margin and legend classes
